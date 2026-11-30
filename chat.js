@@ -85,6 +85,32 @@
         return [...grupo];
     };
 
+    // "semana doce" -> "semana 12", "semana12" -> "semana 12", "S12" -> "semana 12"
+    const NUM_PALABRA = { dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12, trece: 13, catorce: 14, quince: 15, dieciseis: 16 };
+    const NUM_RAICES = new Set(Object.keys(NUM_PALABRA).map(raiz));   // "tres" se reduce a "tre" al buscar
+    function numerosEnDigitos(n) {
+        let t = n.replace(/\bs(\d{1,2})\b/g, 'semana $1')
+            .replace(/\b(semanas?|unidad|actividad|proyecto|ejercicio)(\d)/g, '$1 $2');
+        if (!/(semana|unidad|actividad|proyecto|ejercicio)/.test(t)) return t;
+        t = t.replace(/\b(semanas?|unidad|actividad|proyecto|ejercicio)\s+(uno|primera|primero)\b/g, '$1 1');
+        return t.replace(/\b(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieciseis)\b/g, (w) => NUM_PALABRA[w]);
+    }
+
+    // "10 a 12" -> 10, 11, 12;  "6, 7 y 8" -> 6, 7, 8
+    function expandirSemanas(txt) {
+        const toks = [...txt.matchAll(/(\d{1,2})|\b(a|al|hasta)\b/g)].map((m) => (m[1] ? Number(m[1]) : 'a'));
+        const out = [];
+        toks.forEach((t, i) => {
+            if (t !== 'a') { out.push(t); return; }
+            const ini = toks[i - 1];
+            const fin = toks[i + 1];
+            if (typeof ini === 'number' && typeof fin === 'number' && fin > ini && fin - ini <= 16) {
+                for (let k = ini + 1; k < fin; k++) out.push(k);
+            }
+        });
+        return [...new Set(out)].sort((a, b) => a - b).slice(0, 8);
+    }
+
     /* ---------------------------------------------------------------
        Motor: construye el índice y responde preguntas
        --------------------------------------------------------------- */
@@ -224,8 +250,11 @@
         // Palabras de tema de la pregunta (sin las genéricas), mostrando la palabra tal como la escribió la persona
         function temaDe(texto) {
             const escritas = String(texto).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+            const hayNumeracion = /(semana|unidad|actividad|proyecto|ejercicio)/.test(norm(texto)) || /\bs\d/.test(norm(texto));
             return palabrasDe(texto, true)
                 .filter((w) => !GENERICAS.has(w))
+                .filter((w) => !/^(s|semanas?|unidad|actividad|proyecto|ejercicio)\d{1,2}$/.test(w))
+                .filter((w) => !(hayNumeracion && NUM_RAICES.has(w)))
                 .map((w) => ({
                     base: w,
                     mostrar: escritas.find((x) => raiz(norm(x)) === w) || w,
@@ -374,10 +403,13 @@
                 };
             }
             const sem = existentes[0];
-            if (existentes.length === 1 && numActividad && sem.actividades[numActividad - 1]) {
-                const act = sem.actividades[numActividad - 1];
+            const porNumero = existentes.length === 1 && numActividad
+                ? (sem.actividades.find((a) => new RegExp(`^(actividad|proyecto|ejercicio)\\s*0*${numActividad}\\b`).test(norm(a.titulo))) || sem.actividades[numActividad - 1])
+                : null;
+            if (porNumero) {
+                const act = porNumero;
                 return {
-                    texto: `Esto es la actividad ${numActividad} de la semana ${sem.numero}:`,
+                    texto: `Esto es lo que hay de «${act.titulo.split(':')[0]}» en la semana ${sem.numero}:`,
                     items: [itemActividad(sem, act)],
                     chips: [`Resumen de la semana ${sem.numero}`]
                 };
@@ -498,7 +530,7 @@
         /* ---------- Entrada principal ---------- */
         function responder(entrada) {
             const original = String(entrada ?? '').trim().slice(0, 300);
-            const n = norm(original).replace(/[¿?¡!]/g, ' ').replace(/\s+/g, ' ').trim();
+            const n = numerosEnDigitos(norm(original).replace(/[¿?¡!]/g, ' ').replace(/\s+/g, ' ').trim());
             if (!n) return bienvenida();
 
             if (/^(hola|holi|buenas|buenos dias|buenas tardes|buenas noches|hey|saludos|que tal)\b/.test(n) && n.split(' ').length <= 4) return bienvenida();
@@ -509,11 +541,11 @@
 
             // Filtros: semanas y unidad mencionadas
             const filtros = { semanas: [], unidad: null };
-            const mSem = n.match(/semanas?\s+(\d{1,2}(?:\s*(?:,|y|e|-|a|al)\s*(?:la\s+)?\d{1,2})*)/);
-            if (mSem) filtros.semanas = [...new Set((mSem[1].match(/\d{1,2}/g) || []).map(Number))].slice(0, 4);
+            const mSem = n.match(/semanas?\s+(\d{1,2}(?:\s*(?:,|y|e|-|a|al|hasta)\s*(?:la\s+)?\d{1,2})*)/);
+            if (mSem) filtros.semanas = expandirSemanas(mSem[1]);
             const mUni = n.match(/unidad\s+(\d{1,2})/);
             if (mUni) filtros.unidad = Number(mUni[1]);
-            const mAct = n.match(/actividad(?:es)?\s+(\d{1,2})/);
+            const mAct = n.match(/(?:actividad(?:es)?|proyecto|ejercicio)\s+(\d{1,2})/);
             const numActividad = mAct ? Number(mAct[1]) : null;
 
             if (/(contacto|contactar|contactarte|correo|email|e-mail|github|linkedin|escribirte|escribirle|redes)/.test(n) && !filtros.semanas.length) return respuestaContacto();
@@ -536,6 +568,7 @@
             };
 
             if (!tema.length) {
+                if (filtros.semanas.length === 1 && numActividad) return respuestaSemanas(filtros.semanas, numActividad);
                 if (filtros.semanas.length) return (pideCodigo && hayCodigo && listaProyectos()) || respuestaSemanas(filtros.semanas, numActividad);
                 if (filtros.unidad) return respuestaUnidad(filtros.unidad);
                 if (pideCodigo) return (hayCodigo && listaProyectos()) || respuestaVacia(true);

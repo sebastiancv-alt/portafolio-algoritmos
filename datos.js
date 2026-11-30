@@ -665,6 +665,100 @@
               ]
             }
           ]
+        },
+
+        /* ============================ SEMANA 13 ============================ */
+        {
+          numero: 13,
+          titulo: "Listas circulares",
+          actividades: [
+            {
+              titulo: "Gestión de estudiantes con lista circular",
+              descripcion: "Métodos de la gestión de estudiantes con una lista circular, con el informe y el código del proyecto.",
+              carpeta: "archivos/semana13",
+              archivos: [
+                ["Código del proyecto (GestionEstudiantesCircular)", "GestionEstudiantesCircular.zip"],
+                ["Informe del proyecto (Word)", "Informe_GestionEstudiantesCircular.docx"],
+                ["Método 1", "metodo01.png"],
+                ["Método 2", "metodo02.png"],
+                ["Método 3", "metodo03.png"],
+                ["Método 4", "metodo04.png"],
+                ["Método 5", "metodo05.png"],
+                ["Método 6", "metodo06.png"],
+                ["Método 7", "metodo07.png"],
+                ["Método 8", "metodo08.png"],
+                ["Método 9", "metodo09.png"],
+                ["Método 10", "metodo10.png"],
+                ["Método 11", "metodo11.png"],
+                ["Método 12", "metodo12.png"],
+                ["Método 13", "metodo13.png"],
+                ["Método 14", "metodo14.png"],
+                ["Método 15", "metodo15.png"],
+                ["Método 16", "metodo16.png"],
+                ["Método 17", "metodo17.png"],
+                ["Método 18", "metodo18.png"],
+                ["Método 19", "metodo19.png"],
+                ["Método 20", "metodo20.png"]
+              ]
+            }
+          ]
+        },
+
+        /* ============================ SEMANA 14 ============================ */
+        {
+          numero: 14,
+          titulo: "Árboles binarios de búsqueda",
+          actividades: [
+            {
+              titulo: "Proyecto 1: Catálogo de almacén con árbol BST",
+              descripcion: "Métodos del catálogo de almacén con un árbol binario de búsqueda (BST), con el código del proyecto.",
+              carpeta: "archivos/semana14/Proyecto01",
+              archivos: [
+                ["Código del proyecto (CatalogoAlmacenBST)", "CatalogoAlmacenBST.zip"],
+                ["Método 1", "Proyecto01_Metodo01.png"],
+                ["Método 2", "Proyecto01_Metodo02.png"],
+                ["Método 3", "Proyecto01_Metodo03.png"],
+                ["Método 4", "Proyecto01_Metodo04.png"],
+                ["Método 5", "Proyecto01_Metodo05.png"],
+                ["Método 6", "Proyecto01_Metodo06.png"],
+                ["Método 7", "Proyecto01_Metodo07.png"],
+                ["Método 8", "Proyecto01_Metodo08.png"],
+                ["Método 9", "Proyecto01_Metodo09.png"],
+                ["Método 10", "Proyecto01_Metodo10.png"],
+                ["Método 11", "Proyecto01_Metodo11.png"],
+                ["Método 12", "Proyecto01_Metodo12.png"],
+                ["Método 13", "Proyecto01_Metodo13.png"],
+                ["Método 14", "Proyecto01_Metodo14.png"],
+                ["Método 15", "Proyecto01_Metodo15.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 2: Gestión de expedientes con árbol BST",
+              descripcion: "Métodos de la gestión de expedientes con un árbol binario de búsqueda (BST), con el código del proyecto.",
+              carpeta: "archivos/semana14/Proyecto02",
+              archivos: [
+                ["Código del proyecto (GestionExpedientesBST)", "GestionExpedientesBST.zip"],
+                ["Método 1", "Proyecto02_metodo01.png"],
+                ["Método 2", "Proyecto02_metodo02.png"],
+                ["Método 3", "Proyecto02_metodo03.png"],
+                ["Método 4", "Proyecto02_metodo04.png"],
+                ["Método 5", "Proyecto02_metodo05.png"],
+                ["Método 6", "Proyecto02_metodo06.png"],
+                ["Método 7", "Proyecto02_metodo07.png"],
+                ["Método 8", "Proyecto02_metodo08.png"],
+                ["Método 9", "Proyecto02_metodo09.png"],
+                ["Método 10", "Proyecto02_metodo10.png"],
+                ["Método 11", "Proyecto02_metodo11.png"],
+                ["Método 12", "Proyecto02_metodo12.png"],
+                ["Método 13", "Proyecto02_metodo13.png"],
+                ["Método 14", "Proyecto02_metodo14.png"],
+                ["Método 15", "Proyecto02_metodo15.png"],
+                ["Método 16", "Proyecto02_metodo16.png"],
+                ["Método 17", "Proyecto02_metodo17.png"],
+                ["Método 18", "Proyecto02_metodo18.png"]
+              ]
+            }
+          ]
         }
 
         /* ---------------------------------------------------------------
@@ -673,13 +767,13 @@
            que cierra "semanas", y cambia los textos.
   
         ,{
-          numero: 13,
+          numero: 15,
           titulo: "Título de la semana",
           actividades: [
             {
               titulo: "Nombre de la actividad",
               descripcion: "Una frase que explique de qué trata.",
-              carpeta: "archivos/semana13",
+              carpeta: "archivos/semana15",
               archivos: [
                 ["Enunciado", "Enunciado.pdf"],
                 ["Infografía del proceso", "infografia1.png"]
