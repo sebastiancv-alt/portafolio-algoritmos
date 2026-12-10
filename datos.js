@@ -759,6 +759,108 @@
               ]
             }
           ]
+        },
+
+        /* ============================ SEMANA 15 ============================ */
+        {
+          numero: 15,
+          titulo: "Grafos",
+          actividades: [
+            {
+              titulo: "Proyecto 1: Gestión de rutas urbanas",
+              descripcion: "Métodos de la gestión de rutas urbanas con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto01",
+              archivos: [
+                ["Código del proyecto (GestionRutasUrbanas)", "GestionRutasUrbanas.zip"],
+                ["Método 1", "Proyecto01_Metodo01.png"],
+                ["Método 2", "Proyecto01_Metodo02.png"],
+                ["Método 3", "Proyecto01_Metodo03.png"],
+                ["Método 4", "Proyecto01_Metodo04.png"],
+                ["Método 5", "Proyecto01_Metodo05.png"],
+                ["Método 6", "Proyecto01_Metodo06.png"],
+                ["Método 7", "Proyecto01_Metodo07.png"],
+                ["Método 8", "Proyecto01_Metodo08.png"],
+                ["Método 9", "Proyecto01_Metodo09.png"],
+                ["Método 10", "Proyecto01_Metodo10.png"],
+                ["Método 11", "Proyecto01_Metodo11.png"],
+                ["Método 12", "Proyecto01_Metodo12.png"],
+                ["Método 13", "Proyecto01_Metodo13.png"],
+                ["Método 14", "Proyecto01_Metodo14.png"],
+                ["Método 15", "Proyecto01_Metodo15.png"],
+                ["Método 16", "Proyecto01_Metodo16.png"],
+                ["Método 17", "Proyecto01_Metodo17.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 2: Red de colaboración de estudiantes",
+              descripcion: "Métodos de la red de colaboración de estudiantes con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto02",
+              archivos: [
+                ["Código del proyecto (RedColaboracionEstudiantes)", "RedColaboracionEstudiantes.zip"],
+                ["Método 1", "Proyecto02_Metodo01.png"],
+                ["Método 2", "Proyecto02_Metodo02.png"],
+                ["Método 3", "Proyecto02_Metodo03.png"],
+                ["Método 4", "Proyecto02_Metodo04.png"],
+                ["Método 5", "Proyecto02_Metodo05.png"],
+                ["Método 6", "Proyecto02_Metodo06.png"],
+                ["Método 7", "Proyecto02_Metodo07.png"],
+                ["Método 8", "Proyecto02_Metodo08.png"],
+                ["Método 9", "Proyecto02_Metodo09.png"],
+                ["Método 10", "Proyecto02_Metodo10.png"],
+                ["Método 11", "Proyecto02_Metodo11.png"],
+                ["Método 12", "Proyecto02_Metodo12.png"],
+                ["Método 13", "Proyecto02_Metodo13.png"],
+                ["Método 14", "Proyecto02_Metodo14.png"],
+                ["Método 15", "Proyecto02_Metodo15.png"],
+                ["Método 16", "Proyecto02_Metodo16.png"],
+                ["Método 17", "Proyecto02_Metodo17.png"],
+                ["Método 18", "Proyecto02_Metodo18.png"],
+                ["Método 19", "Proyecto02_Metodo19.png"],
+                ["Método 20", "Proyecto02_Metodo20.png"],
+                ["Método 21", "Proyecto02_Metodo21.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 3: Red de distribución logística",
+              descripcion: "Métodos de la red de distribución logística con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto03",
+              archivos: [
+                ["Código del proyecto (RedDistribucionLogistica)", "RedDistribucionLogistica.zip"],
+                ["Método 1", "Proyecto03_Metodo01.png"],
+                ["Método 2", "Proyecto03_Metodo02.png"],
+                ["Método 3", "Proyecto03_Metodo03.png"],
+                ["Método 4", "Proyecto03_Metodo04.png"],
+                ["Método 5", "Proyecto03_Metodo05.png"],
+                ["Método 6", "Proyecto03_Metodo06.png"],
+                ["Método 7", "Proyecto03_Metodo07.png"],
+                ["Método 8", "Proyecto03_Metodo08.png"],
+                ["Método 9", "Proyecto03_Metodo09.png"],
+                ["Método 10", "Proyecto03_Metodo10.png"],
+                ["Método 11", "Proyecto03_Metodo11.png"],
+                ["Método 12", "Proyecto03_Metodo12.png"],
+                ["Método 13", "Proyecto03_Metodo13.png"],
+                ["Método 14", "Proyecto03_Metodo14.png"],
+                ["Método 15", "Proyecto03_Metodo15.png"],
+                ["Método 16", "Proyecto03_Metodo16.png"],
+                ["Método 17", "Proyecto03_Metodo17.png"],
+                ["Método 18", "Proyecto03_Metodo18.png"],
+                ["Método 19", "Proyecto03_Metodo19.png"],
+                ["Método 20", "Proyecto03_Metodo20.png"],
+                ["Método 21", "Proyecto03_Metodo21.png"],
+                ["Método 22", "Proyecto03_Metodo22.png"],
+                ["Método 23", "Proyecto03_Metodo23.png"],
+                ["Método 24", "Proyecto03_Metodo24.png"],
+                ["Método 25", "Proyecto03_Metodo25.png"],
+                ["Método 26", "Proyecto03_Metodo26.png"],
+                ["Método 27", "Proyecto03_Metodo27.png"],
+                ["Método 28", "Proyecto03_Metodo28.png"],
+                ["Método 29", "Proyecto03_Metodo29.png"],
+                ["Método 30", "Proyecto03_Metodo30.png"],
+                ["Método 31", "Proyecto03_Metodo31.png"],
+                ["Método 32", "Proyecto03_Metodo32.png"]
+              ]
+            }
+          ]
         }
 
         /* ---------------------------------------------------------------
@@ -767,13 +869,13 @@
            que cierra "semanas", y cambia los textos.
   
         ,{
-          numero: 15,
+          numero: 16,
           titulo: "Título de la semana",
           actividades: [
             {
               titulo: "Nombre de la actividad",
               descripcion: "Una frase que explique de qué trata.",
-              carpeta: "archivos/semana15",
+              carpeta: "archivos/semana16",
               archivos: [
                 ["Enunciado", "Enunciado.pdf"],
                 ["Infografía del proceso", "infografia1.png"]
