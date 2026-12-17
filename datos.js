@@ -667,17 +667,213 @@
           ]
         },
 
+        /* ============================ SEMANA 13 ============================ */
+        {
+          numero: 13,
+          titulo: "Listas circulares",
+          actividades: [
+            {
+              titulo: "Gestión de estudiantes con lista circular",
+              descripcion: "Métodos de la gestión de estudiantes con una lista circular, con el informe y el código del proyecto.",
+              carpeta: "archivos/semana13",
+              archivos: [
+                ["Código del proyecto (GestionEstudiantesCircular)", "GestionEstudiantesCircular.zip"],
+                ["Informe del proyecto (Word)", "Informe_GestionEstudiantesCircular.docx"],
+                ["Método 1", "metodo01.png"],
+                ["Método 2", "metodo02.png"],
+                ["Método 3", "metodo03.png"],
+                ["Método 4", "metodo04.png"],
+                ["Método 5", "metodo05.png"],
+                ["Método 6", "metodo06.png"],
+                ["Método 7", "metodo07.png"],
+                ["Método 8", "metodo08.png"],
+                ["Método 9", "metodo09.png"],
+                ["Método 10", "metodo10.png"],
+                ["Método 11", "metodo11.png"],
+                ["Método 12", "metodo12.png"],
+                ["Método 13", "metodo13.png"],
+                ["Método 14", "metodo14.png"],
+                ["Método 15", "metodo15.png"],
+                ["Método 16", "metodo16.png"],
+                ["Método 17", "metodo17.png"],
+                ["Método 18", "metodo18.png"],
+                ["Método 19", "metodo19.png"],
+                ["Método 20", "metodo20.png"]
+              ]
+            }
+          ]
+        },
+
+        /* ============================ SEMANA 14 ============================ */
+        {
+          numero: 14,
+          titulo: "Árboles binarios de búsqueda",
+          actividades: [
+            {
+              titulo: "Proyecto 1: Catálogo de almacén con árbol BST",
+              descripcion: "Métodos del catálogo de almacén con un árbol binario de búsqueda (BST), con el código del proyecto.",
+              carpeta: "archivos/semana14/Proyecto01",
+              archivos: [
+                ["Código del proyecto (CatalogoAlmacenBST)", "CatalogoAlmacenBST.zip"],
+                ["Método 1", "Proyecto01_Metodo01.png"],
+                ["Método 2", "Proyecto01_Metodo02.png"],
+                ["Método 3", "Proyecto01_Metodo03.png"],
+                ["Método 4", "Proyecto01_Metodo04.png"],
+                ["Método 5", "Proyecto01_Metodo05.png"],
+                ["Método 6", "Proyecto01_Metodo06.png"],
+                ["Método 7", "Proyecto01_Metodo07.png"],
+                ["Método 8", "Proyecto01_Metodo08.png"],
+                ["Método 9", "Proyecto01_Metodo09.png"],
+                ["Método 10", "Proyecto01_Metodo10.png"],
+                ["Método 11", "Proyecto01_Metodo11.png"],
+                ["Método 12", "Proyecto01_Metodo12.png"],
+                ["Método 13", "Proyecto01_Metodo13.png"],
+                ["Método 14", "Proyecto01_Metodo14.png"],
+                ["Método 15", "Proyecto01_Metodo15.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 2: Gestión de expedientes con árbol BST",
+              descripcion: "Métodos de la gestión de expedientes con un árbol binario de búsqueda (BST), con el código del proyecto.",
+              carpeta: "archivos/semana14/Proyecto02",
+              archivos: [
+                ["Código del proyecto (GestionExpedientesBST)", "GestionExpedientesBST.zip"],
+                ["Método 1", "Proyecto02_metodo01.png"],
+                ["Método 2", "Proyecto02_metodo02.png"],
+                ["Método 3", "Proyecto02_metodo03.png"],
+                ["Método 4", "Proyecto02_metodo04.png"],
+                ["Método 5", "Proyecto02_metodo05.png"],
+                ["Método 6", "Proyecto02_metodo06.png"],
+                ["Método 7", "Proyecto02_metodo07.png"],
+                ["Método 8", "Proyecto02_metodo08.png"],
+                ["Método 9", "Proyecto02_metodo09.png"],
+                ["Método 10", "Proyecto02_metodo10.png"],
+                ["Método 11", "Proyecto02_metodo11.png"],
+                ["Método 12", "Proyecto02_metodo12.png"],
+                ["Método 13", "Proyecto02_metodo13.png"],
+                ["Método 14", "Proyecto02_metodo14.png"],
+                ["Método 15", "Proyecto02_metodo15.png"],
+                ["Método 16", "Proyecto02_metodo16.png"],
+                ["Método 17", "Proyecto02_metodo17.png"],
+                ["Método 18", "Proyecto02_metodo18.png"]
+              ]
+            }
+          ]
+        },
+
+        /* ============================ SEMANA 15 ============================ */
+        {
+          numero: 15,
+          titulo: "Grafos",
+          actividades: [
+            {
+              titulo: "Proyecto 1: Gestión de rutas urbanas",
+              descripcion: "Métodos de la gestión de rutas urbanas con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto01",
+              archivos: [
+                ["Código del proyecto (GestionRutasUrbanas)", "GestionRutasUrbanas.zip"],
+                ["Método 1", "Proyecto01_Metodo01.png"],
+                ["Método 2", "Proyecto01_Metodo02.png"],
+                ["Método 3", "Proyecto01_Metodo03.png"],
+                ["Método 4", "Proyecto01_Metodo04.png"],
+                ["Método 5", "Proyecto01_Metodo05.png"],
+                ["Método 6", "Proyecto01_Metodo06.png"],
+                ["Método 7", "Proyecto01_Metodo07.png"],
+                ["Método 8", "Proyecto01_Metodo08.png"],
+                ["Método 9", "Proyecto01_Metodo09.png"],
+                ["Método 10", "Proyecto01_Metodo10.png"],
+                ["Método 11", "Proyecto01_Metodo11.png"],
+                ["Método 12", "Proyecto01_Metodo12.png"],
+                ["Método 13", "Proyecto01_Metodo13.png"],
+                ["Método 14", "Proyecto01_Metodo14.png"],
+                ["Método 15", "Proyecto01_Metodo15.png"],
+                ["Método 16", "Proyecto01_Metodo16.png"],
+                ["Método 17", "Proyecto01_Metodo17.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 2: Red de colaboración de estudiantes",
+              descripcion: "Métodos de la red de colaboración de estudiantes con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto02",
+              archivos: [
+                ["Código del proyecto (RedColaboracionEstudiantes)", "RedColaboracionEstudiantes.zip"],
+                ["Método 1", "Proyecto02_Metodo01.png"],
+                ["Método 2", "Proyecto02_Metodo02.png"],
+                ["Método 3", "Proyecto02_Metodo03.png"],
+                ["Método 4", "Proyecto02_Metodo04.png"],
+                ["Método 5", "Proyecto02_Metodo05.png"],
+                ["Método 6", "Proyecto02_Metodo06.png"],
+                ["Método 7", "Proyecto02_Metodo07.png"],
+                ["Método 8", "Proyecto02_Metodo08.png"],
+                ["Método 9", "Proyecto02_Metodo09.png"],
+                ["Método 10", "Proyecto02_Metodo10.png"],
+                ["Método 11", "Proyecto02_Metodo11.png"],
+                ["Método 12", "Proyecto02_Metodo12.png"],
+                ["Método 13", "Proyecto02_Metodo13.png"],
+                ["Método 14", "Proyecto02_Metodo14.png"],
+                ["Método 15", "Proyecto02_Metodo15.png"],
+                ["Método 16", "Proyecto02_Metodo16.png"],
+                ["Método 17", "Proyecto02_Metodo17.png"],
+                ["Método 18", "Proyecto02_Metodo18.png"],
+                ["Método 19", "Proyecto02_Metodo19.png"],
+                ["Método 20", "Proyecto02_Metodo20.png"],
+                ["Método 21", "Proyecto02_Metodo21.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 3: Red de distribución logística",
+              descripcion: "Métodos de la red de distribución logística con un grafo, con el código del proyecto.",
+              carpeta: "archivos/semana15/Proyecto03",
+              archivos: [
+                ["Código del proyecto (RedDistribucionLogistica)", "RedDistribucionLogistica.zip"],
+                ["Método 1", "Proyecto03_Metodo01.png"],
+                ["Método 2", "Proyecto03_Metodo02.png"],
+                ["Método 3", "Proyecto03_Metodo03.png"],
+                ["Método 4", "Proyecto03_Metodo04.png"],
+                ["Método 5", "Proyecto03_Metodo05.png"],
+                ["Método 6", "Proyecto03_Metodo06.png"],
+                ["Método 7", "Proyecto03_Metodo07.png"],
+                ["Método 8", "Proyecto03_Metodo08.png"],
+                ["Método 9", "Proyecto03_Metodo09.png"],
+                ["Método 10", "Proyecto03_Metodo10.png"],
+                ["Método 11", "Proyecto03_Metodo11.png"],
+                ["Método 12", "Proyecto03_Metodo12.png"],
+                ["Método 13", "Proyecto03_Metodo13.png"],
+                ["Método 14", "Proyecto03_Metodo14.png"],
+                ["Método 15", "Proyecto03_Metodo15.png"],
+                ["Método 16", "Proyecto03_Metodo16.png"],
+                ["Método 17", "Proyecto03_Metodo17.png"],
+                ["Método 18", "Proyecto03_Metodo18.png"],
+                ["Método 19", "Proyecto03_Metodo19.png"],
+                ["Método 20", "Proyecto03_Metodo20.png"],
+                ["Método 21", "Proyecto03_Metodo21.png"],
+                ["Método 22", "Proyecto03_Metodo22.png"],
+                ["Método 23", "Proyecto03_Metodo23.png"],
+                ["Método 24", "Proyecto03_Metodo24.png"],
+                ["Método 25", "Proyecto03_Metodo25.png"],
+                ["Método 26", "Proyecto03_Metodo26.png"],
+                ["Método 27", "Proyecto03_Metodo27.png"],
+                ["Método 28", "Proyecto03_Metodo28.png"],
+                ["Método 29", "Proyecto03_Metodo29.png"],
+                ["Método 30", "Proyecto03_Metodo30.png"],
+                ["Método 31", "Proyecto03_Metodo31.png"],
+                ["Método 32", "Proyecto03_Metodo32.png"]
+              ]
+            }
+          ]
+        },
+
         /* ============================ SEMANA 16 ============================ */
         {
           numero: 16,
-          titulo: "Comparación de métodos de intercambio",
+          titulo: "Proyecto final",
           actividades: [
             {
               titulo: "Proyecto 3: Comparación de intercambio",
-              descripcion: "Código del proyecto que compara distintas formas de intercambio.",
+              descripcion: "Código del proyecto de comparación de métodos de ordenamiento por intercambio.",
               carpeta: "archivos/semana16",
               archivos: [
-                ["Código del proyecto (Comparación de intercambio)", "Proyecto3_ComparacionIntercambio.zip"]
+                ["Código del proyecto (ComparacionIntercambio)", "Proyecto3_ComparacionIntercambio.zip"]
               ]
             }
           ]
@@ -689,13 +885,13 @@
            que cierra "semanas", y cambia los textos.
   
         ,{
-          numero: 13,
+          numero: 17,
           titulo: "Título de la semana",
           actividades: [
             {
               titulo: "Nombre de la actividad",
               descripcion: "Una frase que explique de qué trata.",
-              carpeta: "archivos/semana13",
+              carpeta: "archivos/semana17",
               archivos: [
                 ["Enunciado", "Enunciado.pdf"],
                 ["Infografía del proceso", "infografia1.png"]
