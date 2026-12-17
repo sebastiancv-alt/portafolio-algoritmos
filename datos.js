@@ -670,14 +670,14 @@
         /* ============================ SEMANA 16 ============================ */
         {
           numero: 16,
-          titulo: "Proyecto final",
+          titulo: "Comparación de métodos de intercambio",
           actividades: [
             {
               titulo: "Proyecto 3: Comparación de intercambio",
-              descripcion: "Código del proyecto de comparación de métodos de ordenamiento por intercambio.",
+              descripcion: "Código del proyecto que compara distintas formas de intercambio.",
               carpeta: "archivos/semana16",
               archivos: [
-                ["Código del proyecto (ComparacionIntercambio)", "Proyecto3_ComparacionIntercambio.zip"]
+                ["Código del proyecto (Comparación de intercambio)", "Proyecto3_ComparacionIntercambio.zip"]
               ]
             }
           ]
