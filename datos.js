@@ -871,7 +871,7 @@
             {
               titulo: "Actividad 1: Sistema de ventas",
               descripcion: "Métodos del sistema de ventas, con el código del proyecto.",
-              carpeta: "archivos/semana16/proyecto01",
+              carpeta: "archivos/semana16/proyecto1",
               archivos: [
                 ["Código del proyecto (SistemaVentas)", "Actividad1_SistemaVentas.zip"],
                 ["Método 1", "Proyecto01_Metodo01.png"],
@@ -885,7 +885,7 @@
             {
               titulo: "Actividad 2: Ranking de puntajes",
               descripcion: "Métodos del ranking de puntajes, con el código del proyecto.",
-              carpeta: "archivos/semana16/proyecto02",
+              carpeta: "archivos/semana16/proyecto2",
               archivos: [
                 ["Código del proyecto (RankingPuntajes)", "Actividad2_RankingPuntajes.zip"],
                 ["Método 1", "Proyecto02_Metodo01.png"],
@@ -898,7 +898,7 @@
             {
               titulo: "Proyecto 3: Simulador de búsqueda",
               descripcion: "Métodos del simulador de búsqueda, con el código del proyecto.",
-              carpeta: "archivos/semana16/proyecto03-Final",
+              carpeta: "archivos/semana16/proyecto3",
               archivos: [
                 ["Código del proyecto (SimuladorBusqueda)", "Proyecto3_SimuladorBusqueda.zip"],
                 ["Método 1", "Proyecto03_Metodo01.png"],
