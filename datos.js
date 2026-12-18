@@ -869,11 +869,44 @@
           titulo: "Proyecto final",
           actividades: [
             {
-              titulo: "Proyecto 3: Comparación de intercambio",
-              descripcion: "Código del proyecto de comparación de métodos de ordenamiento por intercambio.",
-              carpeta: "archivos/semana16",
+              titulo: "Actividad 1: Sistema de ventas",
+              descripcion: "Métodos del sistema de ventas, con el código del proyecto.",
+              carpeta: "archivos/semana16/proyecto01",
               archivos: [
-                ["Código del proyecto (ComparacionIntercambio)", "Proyecto3_ComparacionIntercambio.zip"]
+                ["Código del proyecto (SistemaVentas)", "Actividad1_SistemaVentas.zip"],
+                ["Método 1", "Proyecto01_Metodo01.png"],
+                ["Método 2", "Proyecto01_Metodo02.png"],
+                ["Método 3", "Proyecto01_Metodo03.png"],
+                ["Método 4", "Proyecto01_Metodo04.png"],
+                ["Método 5", "Proyecto01_Metodo05.png"],
+                ["Método 6", "Proyecto01_Metodo06.png"]
+              ]
+            },
+            {
+              titulo: "Actividad 2: Ranking de puntajes",
+              descripcion: "Métodos del ranking de puntajes, con el código del proyecto.",
+              carpeta: "archivos/semana16/proyecto02",
+              archivos: [
+                ["Código del proyecto (RankingPuntajes)", "Actividad2_RankingPuntajes.zip"],
+                ["Método 1", "Proyecto02_Metodo01.png"],
+                ["Método 2", "Proyecto02_Metodo02.png"],
+                ["Método 3", "Proyecto02_Metodo03.png"],
+                ["Método 4", "Proyecto02_Metodo04.png"],
+                ["Método 5", "Proyecto02_Metodo05.png"]
+              ]
+            },
+            {
+              titulo: "Proyecto 3: Simulador de búsqueda",
+              descripcion: "Métodos del simulador de búsqueda, con el código del proyecto.",
+              carpeta: "archivos/semana16/proyecto03-Final",
+              archivos: [
+                ["Código del proyecto (SimuladorBusqueda)", "Proyecto3_SimuladorBusqueda.zip"],
+                ["Método 1", "Proyecto03_Metodo01.png"],
+                ["Método 2", "Proyecto03_Metodo02.png"],
+                ["Método 3", "Proyecto03_Metodo03.png"],
+                ["Método 4", "Proyecto03_Metodo04.png"],
+                ["Método 5", "Proyecto03_Metodo05.png"],
+                ["Método 6", "Proyecto03_Metodo06.png"]
               ]
             }
           ]
